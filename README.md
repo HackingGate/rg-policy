@@ -1,5 +1,11 @@
 # rg-policy
 
+> [!IMPORTANT]
+> This repository is deprecated and retained for historical compatibility only.
+> New and existing consumers should use
+> [HackingGate/uphold](https://github.com/HackingGate/uphold), which consolidates
+> Git guards, content policy, and command shims behind one policy file and hook set.
+
 Reusable [pre-commit](https://pre-commit.com/) / [prek](https://github.com/j178/prek)
 hook that enforces repository content policies defined in `policy/rg-policy.toml`
 using [ripgrep](https://github.com/BurntSushi/ripgrep).
